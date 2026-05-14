@@ -1,3 +1,5 @@
+<img src="preview.png"></a>
+
 # HTML Tags
 
 This Chrome extension displays a searchable and filterable list of HTML tags directly in the browser's side panel.
@@ -10,7 +12,8 @@ This Chrome extension displays a searchable and filterable list of HTML tags dir
 
 ## Tech stack
 
-- [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
+- [React 19](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
 - [Vite 8](https://vitejs.dev/) 
 - [Tailwind CSS 4](https://tailwindcss.com/)
 - [Lucide React](https://lucide.dev/)
